@@ -9,6 +9,13 @@
 * Docs: rewrite README for new users and split contributor docs ([#121](https://github.com/test-kitchen/kitchen-rackspace/pull/121)) ([638440a](https://github.com/test-kitchen/kitchen-rackspace/commit/638440a))
 * Remove dependabot config in favor of renovate ([#122](https://github.com/test-kitchen/kitchen-rackspace/pull/122)) ([92dcec9](https://github.com/test-kitchen/kitchen-rackspace/commit/92dcec9))
 
+## [0.22.2](https://github.com/test-kitchen/kitchen-rackspace/compare/v0.22.1...v0.22.2) (2026-12-07)
+
+
+### Bug Fixes
+
+* allow Test Kitchen 5 ([4693e45](https://github.com/test-kitchen/kitchen-rackspace/commit/4693e45562918a0f84985c950183624cfb96cd43))
+
 ## [0.22.1](https://github.com/test-kitchen/kitchen-rackspace/compare/v0.22.0...v0.22.1) (2026-08-30)
 
 
